@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block content %}
+
+{% if avisos %}
+    <u>
+        {%for aviso in avisos %}
+            <li>{{aviso}}</li>
+        {% endfor%}
+    </u>
+{% else %}
+    <p>Nenhum aviso no momento </p>
+    
+{%endif%}
+{%endblock%}

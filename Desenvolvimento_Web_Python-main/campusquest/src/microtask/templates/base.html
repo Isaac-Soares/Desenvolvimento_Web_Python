@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="utf-8" />
+    <title>{% block title %}Campusquest{% endblock %}</title>
+</head>
+
+<body>
+    <header>
+        <nav>
+            <a href="/">Início</a> |
+            <a href="/missoes">Missões</a> |
+            <a href="/avisos">Avisos</a> |
+            <a href="/sobre">Sobre</a>
+        </nav>
+        <h2>MicroTask</h2>
+        <hr />
+    </header>
+    <main>
+        {% block content %}{% endblock %}
+    </main>
+    <footer>
+        <hr />
+        <small>Salvador Melo</small>
+    </footer>
+</body>
+
+</html>

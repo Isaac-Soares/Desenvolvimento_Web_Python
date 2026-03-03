@@ -1,0 +1,8 @@
+{% extends "base.html" %}
+{% block content %}
+<ul>
+    {% for missao in missions %}
+        <li>{{missao}}</li>
+    {% endfor %}
+</ul>
+{% endblock %}
